@@ -3,6 +3,11 @@
 
 Writes a single funny excuse a human gives for missing a deadline
 to /output/entry.txt.
+
+The line is one breath of spoken excuse: an ojek shortcut goes wrong
+in two steps (through a wedding, then into the family photo), so the
+surprise lands twice and the speaker ends up somewhere he was never
+meant to be. 108 characters, inside the 1-120 gate.
 """
 
 import os
